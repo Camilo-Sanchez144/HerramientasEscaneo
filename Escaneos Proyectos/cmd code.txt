@@ -1,9 +1,8 @@
 install: docker build -f Dockerfile.alpine -t scan-runner .
 
+
 -e TICKET_ID=""
 
-docker run --rm -e TIMESTAMP="0" -e USER_EMAIL="0" -e SNYK_CLIENT_ID="b5fa1047-7052-4c25-8f33-f8e5234ef29d" -e SNYK_CLIENT_SECRET="snyk_cs_ipzUU8NvMK_D_KCRa4uzd15t943sFXPyME2GhV_b7Po__v1" -e STACKHAWK_API_KEY="hawk.ZwQOAPbFwfB0KQ9yNBEa.y9tvp1QplHMfvSuy9MfU" -e GITHUB_PAT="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" -e BITBUCKET_TOKEN="ATATT3xFfGF0iPEqJ3CtZqv5okhL0zJI93og-ZVBpO7m1yEMQidQpcsKn3yzE3mYlF47M6kjo3PlImEprPV9KzgLnkVOTfYMznm31g_iGr_2R-lGjuQygB9zsI4vX-RqbovLG-MEZscbdYdjk6Ze1jKCl1dd8ybPLcHF5bZw4fA6Nwt3MkTOhX0=0A654483" -e SNYK_PROJECTS='[{"name":"TEST_BITBUCKET", "url": "https://bitbucket.org/simetrikteam/control_zip/commits/60eb7a9c86656c4a5bc1d7717116fbd783b10eed"}]' -e WEBHOOK_URL='https://mgonzalezg.app.n8n.cloud/webhook/1cbd69f4-e7f2-4002-9738-8f74e551258a' scan-runner:latest
+docker run --rm -e TIMESTAMP="0" -e USER_EMAIL="0" -e SNYK_CLIENT_ID="" -e SNYK_CLIENT_SECRET="" -e STACKHAWK_API_KEY="" -e GITHUB_PAT="" -e BITBUCKET_TOKEN="" -e SNYK_PROJECTS='[{"name":"TEST_BITBUCKET", "url": "https://bitbucket.org/simetrikteam/control_zip/commits/60eb7a9c86656c4a5bc1d7717116fbd783b10eed"}]' -e WEBHOOK_URL='' scan-runner:latest
 
 in docker scan case: -e SNYK_PROJECTS='[{"name":"docker.io/766860539595.dkr.ecr.us-east-2.amazonaws.com/dev/ag/backend", "url": ""}]'
-
-https://github.com/simetrik-inc/ag-customers-iac/tree/main/ag-smart-parser-iac
